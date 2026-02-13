@@ -1,5 +1,5 @@
 document.getElementById("blog").addEventListener("click", function (event) {
-    window.location.href = "../blog.html";
+    window.location.href = "dev-board/blog.html";
 });
 
 // bg change
