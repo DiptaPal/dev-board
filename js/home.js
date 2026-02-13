@@ -1,5 +1,5 @@
 document.getElementById("blog").addEventListener("click", function (event) {
-    window.location.href = "dev-board/blog.html";
+    window.location.href = "https://diptapal.github.io/dev-board/blog.html";
 });
 
 // bg change
