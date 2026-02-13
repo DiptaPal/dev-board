@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dev-Board</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/daisyui@5"
+            rel="stylesheet"
+            type="text/css"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body id="body-color" class="bg-[rgba(244,247,255,1)] pt-6 pb-[60px]">
+        <div class="max-w-[1240px] mx-auto">
+            <header>
+                <div
+                    class="flex justify-between items-center flex-col gap-4 sm:flex-row sm:gap-0 bg-base-100 shadow-sm rounded-2xl p-4"
+                >
+                    <div class="flex-1">
+                        <div class="flex items-center gap-4">
+                            <img class="w-10" src="./assets/logo.png" alt="" />
+                            <h2 class="text-3xl font-thin">
+                                Dev<span class="font-bold">Board</span>
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-9">
+                        <div
+                            class="flex justify-center items-center gap-2 bg-[rgba(244,247,255,1)] rounded-[32px] py-2 px-4"
+                        >
+                            <img src="./assets/checkbox.png" alt="" />
+                            <p id="point" class="text-3xl font-bold">23</p>
+                        </div>
+                        <button
+                            id="bg-color"
+                            class="bg-[rgba(244,247,255,1)] p-2 rounded-full cursor-pointer"
+                        >
+                            <img src="./assets/theme-btn.png" alt="" />
+                        </button>
+                    </div>
+                </div>
+            </header>
+            <main class="grid grid-cols-4 gap-6 mt-6">
+                <section
+                    class="col-span-4 lg:col-span-3 rounded-2xl bg-base-100 shadow-sm"
+                >
+                    <div class="p-6 flex flex-col lg:flex-row gap-4">
+                        <div
+                            class="flex items-center justify-center gap-3 p-4 rounded-xl bg-[rgba(244,247,255,1)] w-full lg:w-1/4"
+                        >
+                            <div class="p-3 rounded-full bg-base-100">
+                                <img src="./assets/checkbox.png" alt="" />
+                            </div>
+                            <div>
+                                <p class="text-black/70 font-medium">
+                                    Task Assigned
+                                </p>
+                                <h3 id="task" class="text-3xl font-bold">06</h3>
+                            </div>
+                        </div>
+                        <button
+                            id="blog"
+                            class="cursor-pointer p-4 rounded-xl bg-[linear-gradient(130.7deg,_rgba(55,82,253,1)_0%,_rgba(108,127,250,1)_53%,_rgba(155,168,248,1)_100%)] flex justify-center items-center gap-6 w-full lg:w-2/4"
+                        >
+                            <img class="w-14" src="./assets/board.png" alt="" />
+                            <h4 class="text-white text-2xl">
+                                Discover Something New Today!
+                            </h4>
+                        </button>
+                        <div
+                            class="flex items-center justify-center gap-3 p-4 rounded-xl bg-[rgba(244,247,255,1)] w-full lg:w-1/4"
+                        >
+                            <div class="p-3 rounded-full bg-base-100">
+                                <img src="./assets/calender.png" alt="" />
+                            </div>
+                            <div>
+                                <p
+                                    id="present-day"
+                                    class="text-black/70 font-medium"
+                                >
+                                    Wed ,
+                                </p>
+                                <h3 id="present-date" class="text-xl font-bold">
+                                    Jul 28 2026
+                                </h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="mx-1">
+                            <div
+                                class="w-full h-[2px] bg-[repeating-linear-gradient(to_right,_#3752FD33_0px,_#3752FD33_6px,_transparent_6px,_transparent_12px)]"
+                            ></div>
+                        </div>
+                    </div>
+                    <div
+                        class="p-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6"
+                    >
+                        <div class="rounded-xl p-5 bg-[#F4F7FF] shadow-sm">
+                            <h5 class="py-1 px-2 rounded-md bg-base-100 w-fit">
+                                ShopEase
+                            </h5>
+                            <h3 class="text-xl my-4 font-medium">
+                                Fix Mobile Button Issue
+                            </h3>
+                            <p class="py-1 px-2 rounded-md bg-base-100">
+                                Debug using Chrome DevTools, check for
+                                overlappin...
+                            </p>
+                            <div>
+                                <div class="mx-1 my-3">
+                                    <div
+                                        class="w-full h-[2px] bg-[repeating-linear-gradient(to_right,_#3752FD33_0px,_#3752FD33_6px,_transparent_6px,_transparent_12px)]"
+                                    ></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <p
+                                        class="text-sm text-black/80 font-normal"
+                                    >
+                                        Deadline
+                                    </p>
+                                    <p class="font-medium timeline">
+                                        21 March 2026
+                                    </p>
+                                </div>
+                                <button
+                                    class="rounded-lg py-2 px-3 bg-[#3752FD] text-white cursor-pointer disabled:opacity-20 complete-btn"
+                                >
+                                    Completed
+                                </button>
+                            </div>
+                        </div>
+                        <div class="rounded-xl p-5 bg-[#F4F7FF] shadow-sm">
+                            <h5 class="py-1 px-2 rounded-md bg-base-100 w-fit">
+                                CloudSync
+                            </h5>
+                            <h3 class="text-xl my-4 font-medium">
+                                Add Dark Mode
+                            </h3>
+                            <p class="py-1 px-2 rounded-md bg-base-100">
+                                Store the user's preference in localStorage,
+                                update CSS varia...
+                            </p>
+                            <div>
+                                <div class="mx-1 my-3">
+                                    <div
+                                        class="w-full h-[2px] bg-[repeating-linear-gradient(to_right,_#3752FD33_0px,_#3752FD33_6px,_transparent_6px,_transparent_12px)]"
+                                    ></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <p
+                                        class="text-sm text-black/80 font-normal"
+                                    >
+                                        Deadline
+                                    </p>
+                                    <p class="font-medium timeline">
+                                        21 March 2026
+                                    </p>
+                                </div>
+                                <button
+                                    class="rounded-lg py-2 px-3 bg-[#3752FD] text-white cursor-pointer disabled:opacity-20 complete-btn"
+                                >
+                                    Completed
+                                </button>
+                            </div>
+                        </div>
+                        <div class="rounded-xl p-5 bg-[#F4F7FF] shadow-sm">
+                            <h5 class="py-1 px-2 rounded-md bg-base-100 w-fit">
+                                SwiftPay
+                            </h5>
+                            <h3 class="text-xl my-4 font-medium">
+                                Optimize Home page 
+                            </h3>
+                            <p class="py-1 px-2 rounded-md bg-base-100">
+                                Debug using Chrome DevTools, check for
+                                overlappin...
+                            </p>
+                            <div>
+                                <div class="mx-1 my-3">
+                                    <div
+                                        class="w-full h-[2px] bg-[repeating-linear-gradient(to_right,_#3752FD33_0px,_#3752FD33_6px,_transparent_6px,_transparent_12px)]"
+                                    ></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <p
+                                        class="text-sm text-black/80 font-normal"
+                                    >
+                                        Deadline
+                                    </p>
+                                    <p class="font-medium timeline">
+                                        21 March 2026
+                                    </p>
+                                </div>
+                                <button
+                                    class="rounded-lg py-2 px-3 bg-[#3752FD] text-white cursor-pointer disabled:opacity-20 complete-btn"
+                                >
+                                    Completed
+                                </button>
+                            </div>
+                        </div>
+                        <div class="rounded-xl p-5 bg-[#F4F7FF] shadow-sm">
+                            <h5 class="py-1 px-2 rounded-md bg-base-100 w-fit">
+                                Meta
+                            </h5>
+                            <h3 class="text-xl my-4 font-medium">
+                                Add new emoji 🤲
+                            </h3>
+                            <p class="py-1 px-2 rounded-md bg-base-100">
+                                Debug using Chrome DevTools, check for
+                                overlappin...
+                            </p>
+                            <div>
+                                <div class="mx-1 my-3">
+                                    <div
+                                        class="w-full h-[2px] bg-[repeating-linear-gradient(to_right,_#3752FD33_0px,_#3752FD33_6px,_transparent_6px,_transparent_12px)]"
+                                    ></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <p
+                                        class="text-sm text-black/80 font-normal"
+                                    >
+                                        Deadline
+                                    </p>
+                                    <p class="font-medium timeline">
+                                        21 March 2026
+                                    </p>
+                                </div>
+                                <button
+                                    class="rounded-lg py-2 px-3 bg-[#3752FD] text-white cursor-pointer disabled:opacity-20 complete-btn"
+                                >
+                                    Completed
+                                </button>
+                            </div>
+                        </div>
+                        <div class="rounded-xl p-5 bg-[#F4F7FF] shadow-sm">
+                            <h5 class="py-1 px-2 rounded-md bg-base-100 w-fit">
+                                Google LLC
+                            </h5>
+                            <h3 class="text-xl my-4 font-medium">
+                                Integrate OpenAI API
+                            </h3>
+                            <p class="py-1 px-2 rounded-md bg-base-100">
+                                Debug using Chrome DevTools, check for
+                                overlappin...
+                            </p>
+                            <div>
+                                <div class="mx-1 my-3">
+                                    <div
+                                        class="w-full h-[2px] bg-[repeating-linear-gradient(to_right,_#3752FD33_0px,_#3752FD33_6px,_transparent_6px,_transparent_12px)]"
+                                    ></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <p
+                                        class="text-sm text-black/80 font-normal"
+                                    >
+                                        Deadline
+                                    </p>
+                                    <p class="font-medium timeline">
+                                        21 March 2026
+                                    </p>
+                                </div>
+                                <button
+                                    class="rounded-lg py-2 px-3 bg-[#3752FD] text-white cursor-pointer disabled:opacity-20 complete-btn"
+                                >
+                                    Completed
+                                </button>
+                            </div>
+                        </div>
+                        <div class="rounded-xl p-5 bg-[#F4F7FF] shadow-sm">
+                            <p class="py-1 px-2 rounded-md bg-base-100 w-fit">
+                                Glassdoar
+                            </p>
+                            <h3 class="text-xl my-4 font-medium">
+                                Improve Job searching
+                            </h3>
+                            <p class="py-1 px-2 rounded-md bg-base-100">
+                                Debug using Chrome DevTools, check for
+                                overlappin...
+                            </p>
+                            <div>
+                                <div class="mx-1 my-3">
+                                    <div
+                                        class="w-full h-[2px] bg-[repeating-linear-gradient(to_right,_#3752FD33_0px,_#3752FD33_6px,_transparent_6px,_transparent_12px)]"
+                                    ></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <p
+                                        class="text-sm text-black/80 font-normal"
+                                    >
+                                        Deadline
+                                    </p>
+                                    <p class="font-medium timeline">
+                                        21 March 2026
+                                    </p>
+                                </div>
+                                <button
+                                    class="rounded-lg py-2 px-3 bg-[#3752FD] text-white cursor-pointer disabled:opacity-20 complete-btn"
+                                >
+                                    Completed
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section
+                    class="col-span-4 lg:col-span-1 rounded-2xl bg-base-100 shadow-sm m-3 lg:m-0"
+                >
+                    <div
+                        class="flex flex-col justify-center items-center gap-4 py-6"
+                    >
+                        <div class="flex items-center gap-4">
+                            <img src="./assets/activity.png" alt="" />
+                            <p class="text-xl font-medium">Activity Log</p>
+                        </div>
+                        <button
+                        id="clear-btn"
+                            class="px-[20px] py-[10px] rounded-[8px] text-base bg-[#3752FD] font-medium text-white cursor-pointer"
+                        >
+                            Clear History
+                        </button>
+                    </div>
+                    <div>
+                        <div class="mx-1">
+                            <div
+                                class="w-full h-[2px] bg-[repeating-linear-gradient(to_right,_#3752FD33_0px,_#3752FD33_6px,_transparent_6px,_transparent_12px)]"
+                            ></div>
+                        </div>
+                        <div
+                            id="task-display"
+                            class="p-6 flex flex-col justify-center items-start gap-[28px] text-sm text-black/70"
+                        ></div>
+                    </div>
+                </section>
+            </main>
+        </div>
+        <script src="./js/home.js"></script>
+        <script src="./js/utilities.js"></script>
+    </body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dev-Board-Blog</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/daisyui@5"
+            rel="stylesheet"
+            type="text/css"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body id="body-color" class="bg-[rgba(244,247,255,1)] pt-6 pb-[60px]">
+        <div class="max-w-[1240px] mx-auto">
+            <header>
+                <div
+                    class="flex justify-between items-center flex-col gap-4 sm:flex-row sm:gap-0 bg-base-100 shadow-sm rounded-2xl p-4"
+                >
+                    <div class="flex-1">
+                        <div class="flex items-center gap-4">
+                            <img class="w-10" src="./assets/logo.png" alt="" />
+                            <h2 class="text-3xl font-thin">
+                                Dev<span class="font-bold">Board</span>
+                            </h2>
+                        </div>
+                    </div>
+                    <button
+                        id="home"
+                        class="bg-[#3752FD] text-white rounded-md px-4 py-3 cursor-pointer"
+                    >
+                        Back to Desk
+                    </button>
+                </div>
+            </header>
+            <div>
+                <h2 class="text-2xl font-medium my-4 text-center">Blog</h2>
+                <div class="flex flex-col gap-5">
+                    <div
+                        tabindex="0"
+                        class="collapse collapse-open bg-base-100 border-base-300 border"
+                    >
+                        <div class="collapse-title font-semibold">
+                            Question-1: What are the different ways to select an
+                            element in the DOM?
+                            <div class="h-[1px] mt-3 bg-gray-400 w-full"></div>
+                        </div>
+                        <div class="collapse-content text-sm">
+                            querySelector(): Selects the first match via CSS
+                            selector. <br /><br />
+
+                            querySelectorAll(): Selects all matches via CSS
+                            selector. <br /><br />
+
+                            getElementById(): Selects by unique ID. <br /><br />
+
+                            getElementsByClassName(): Selects by class name.
+                            <br /><br />
+
+                            getElementsByTagName(): Selects by tag name.
+                            <br /><br />
+                        </div>
+                    </div>
+                    <div
+                        tabindex="0"
+                        class="collapse collapse-open bg-base-100 border-base-300 border"
+                    >
+                        <div class="collapse-title font-semibold">
+                            Question-2: What is the difference between
+                            innerHTML, innerText, and textContent ?
+
+                            <div
+                                class="h-[1.4px] mt-3 bg-gray-400 w-full"
+                            ></div>
+                        </div>
+                        <div class="collapse-content text-sm">
+                            innerHTML: Returns or sets the HTML markup contained
+                            within the element. <br /><br />
+
+                            innerText: Returns or sets only the "rendered" text
+                            content (takes CSS styling into account, such as
+                            display: none). <br /><br />
+
+                            textContent: Returns or sets the raw text content of
+                            the element and its descendants, regardless of CSS
+                            styling.
+                        </div>
+                    </div>
+                    <div
+                        tabindex="0"
+                        class="collapse collapse-open bg-base-100 border-base-300 border"
+                    >
+                        <div class="collapse-title font-semibold">
+                            Question-3: What is event delegation in the DOM?
+                            <div class="h-[1px] mt-3 bg-gray-400 w-full"></div>
+                        </div>
+                        <div class="collapse-content text-sm">
+                            Event delegation is setting a single event listener
+                            on a parent element to manage events for all of its
+                            children. It works by utilizing event bubbling to
+                            handle events from children at the parent level.
+                        </div>
+                    </div>
+                    <div
+                        tabindex="0"
+                        class="collapse collapse-open bg-base-100 border-base-300 border"
+                    >
+                        <div class="collapse-title font-semibold">
+                            Question-4: What is event bubbling in the DOM?
+                            <div class="h-[1px] mt-3 bg-gray-400 w-full"></div>
+                        </div>
+                        <div class="collapse-content text-sm">
+                            Event bubbling is the behavior where an event
+                            triggered on a child element travels up through its
+                            parent elements, triggering any associated event
+                            handlers on those parents along the way.
+                        </div>
+                    </div>
+                    <div
+                        tabindex="0"
+                        class="collapse collapse-open bg-base-100 border-base-300 border"
+                    >
+                        <div class="collapse-title font-semibold">
+                            Question-5: How do you create, add, and remove
+                            elements using JavaScript?
+                            <div class="h-[1px] mt-3 bg-gray-400 w-full"></div>
+                        </div>
+                        <div class="collapse-content text-sm">
+                            1. Create Use document.createElement(). Use
+                            appendChild() or prepend() to insert it into the
+                            DOM. Use .remove() .;
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="./js/blog.js"></script>
+    </body>
+</html>
